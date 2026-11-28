@@ -17,3 +17,4 @@ applying) in this project. Each note is self-contained.
 - [dbt tests](dbt-tests.md) — generic, singular and unit tests and where to put them
 - [Idempotent loads](idempotent-loads.md) — running a load twice must not change the result
 - [Batch vs streaming](batch-vs-streaming.md) — choosing the processing model from the latency need
+- [Null handling](null-handling.md) — the traps of missing values in SQL
