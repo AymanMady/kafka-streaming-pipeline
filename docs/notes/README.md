@@ -19,3 +19,4 @@ applying) in this project. Each note is self-contained.
 - [Batch vs streaming](batch-vs-streaming.md) — choosing the processing model from the latency need
 - [Null handling](null-handling.md) — the traps of missing values in SQL
 - [Logging in pipelines](logging-in-pipelines.md) — logs that help at 3 a.m.
+- [Data lineage](data-lineage.md) — knowing where each dataset comes from and what it feeds
