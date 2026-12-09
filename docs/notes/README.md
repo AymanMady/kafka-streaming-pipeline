@@ -22,3 +22,4 @@ applying) in this project. Each note is self-contained.
 - [Data lineage](data-lineage.md) — knowing where each dataset comes from and what it feeds
 - [Configuration management](configuration-management.md) — separating code, configuration and secrets
 - [Surrogate keys](surrogate-keys.md) — why and how to generate warehouse keys
+- [Delivery semantics](delivery-semantics.md) — at-most-once, at-least-once and exactly-once
