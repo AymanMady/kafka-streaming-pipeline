@@ -20,3 +20,4 @@ applying) in this project. Each note is self-contained.
 - [Null handling](null-handling.md) — the traps of missing values in SQL
 - [Logging in pipelines](logging-in-pipelines.md) — logs that help at 3 a.m.
 - [Data lineage](data-lineage.md) — knowing where each dataset comes from and what it feeds
+- [Configuration management](configuration-management.md) — separating code, configuration and secrets
