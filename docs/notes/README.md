@@ -21,3 +21,4 @@ applying) in this project. Each note is self-contained.
 - [Logging in pipelines](logging-in-pipelines.md) — logs that help at 3 a.m.
 - [Data lineage](data-lineage.md) — knowing where each dataset comes from and what it feeds
 - [Configuration management](configuration-management.md) — separating code, configuration and secrets
+- [Surrogate keys](surrogate-keys.md) — why and how to generate warehouse keys
