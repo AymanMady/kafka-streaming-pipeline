@@ -25,3 +25,4 @@ applying) in this project. Each note is self-contained.
 - [Delivery semantics](delivery-semantics.md) — at-most-once, at-least-once and exactly-once
 - [Slowly changing dimensions (type 2)](scd-type-2.md) — keeping history of dimension attributes
 - [CI for data projects](ci-for-data-projects.md) — what to run on every pull request
+- [Incident runbook](incident-runbook.md) — steps to follow when the pipeline fails
