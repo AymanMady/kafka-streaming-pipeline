@@ -23,3 +23,4 @@ applying) in this project. Each note is self-contained.
 - [Configuration management](configuration-management.md) — separating code, configuration and secrets
 - [Surrogate keys](surrogate-keys.md) — why and how to generate warehouse keys
 - [Delivery semantics](delivery-semantics.md) — at-most-once, at-least-once and exactly-once
+- [Slowly changing dimensions (type 2)](scd-type-2.md) — keeping history of dimension attributes
